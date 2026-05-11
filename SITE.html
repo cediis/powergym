@@ -1,0 +1,208 @@
+<!DOCTYPE html><html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Power Gym Reșița</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }body {
+  background: #000;
+  color: white;
+  line-height: 1.6;
+}
+
+header {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(to bottom, #000, #1a1a1a);
+}
+
+header h1 {
+  font-size: 70px;
+  margin-bottom: 20px;
+}
+
+header p {
+  font-size: 22px;
+  max-width: 800px;
+  margin: auto;
+  color: #ccc;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 35px;
+  background: white;
+  color: black;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+section {
+  padding: 80px 10%;
+}
+
+.about,
+.services,
+.pricing {
+  text-align: center;
+}
+
+.about h2,
+.services h2,
+.pricing h2,
+.contact h2 {
+  font-size: 42px;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.card {
+  background: #111;
+  padding: 30px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+.card p {
+  color: #bbb;
+}
+
+.price {
+  font-size: 50px;
+  margin: 20px 0;
+  font-weight: bold;
+}
+
+.contact {
+  text-align: center;
+  background: #111;
+}
+
+.contact p {
+  margin: 15px 0;
+  color: #ccc;
+  font-size: 18px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #000;
+  color: #777;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 45px;
+  }
+
+  header p {
+    font-size: 18px;
+  }
+}
+
+  </style>
+</head>
+<body> <header>
+    <div>
+      <h1>Power Gym Reșița</h1>
+      <p>
+        Transformă-ți corpul și stilul de viață într-o sală modernă,
+        echipată complet pentru fitness, cardio și antrenamente personale.
+      </p>
+      <a href="#contact" class="btn">Începe acum</a>
+    </div>
+  </header> <section class="about">
+    <h2>Despre noi</h2>
+    <p>
+      Power Gym Reșița oferă un spațiu modern pentru antrenamente,
+      echipamente premium și antrenori dedicați.
+      Indiferent dacă vrei să slăbești sau să crești masa musculară,
+      aici găsești tot ce ai nevoie.
+    </p>
+  </section> <section class="services">
+    <h2>Serviciile noastre</h2><div class="cards">
+  <div class="card">
+    <h3>Fitness</h3>
+    <p>Echipamente moderne pentru antrenamente complete.</p>
+  </div>
+
+  <div class="card">
+    <h3>Cardio</h3>
+    <p>Benzi și biciclete pentru rezistență și sănătate.</p>
+  </div>
+
+  <div class="card">
+    <h3>Personal Trainer</h3>
+    <p>Antrenori profesioniști pentru rezultate rapide.</p>
+  </div>
+</div>
+
+  </section> <section class="pricing">
+    <h2>Abonamente</h2><div class="cards">
+  <div class="card">
+    <h3>Basic</h3>
+    <div class="price">99 RON</div>
+    <p>Acces sală</p>
+    <p>Program standard</p>
+  </div>
+
+  <div class="card">
+    <h3>Premium</h3>
+    <div class="price">149 RON</div>
+    <p>Acces complet</p>
+    <p>1 antrenament personal</p>
+  </div>
+
+  <div class="card">
+    <h3>VIP</h3>
+    <div class="price">249 RON</div>
+    <p>Acces non-stop</p>
+    <p>Trainer dedicat</p>
+  </div>
+</div>
+
+  </section> <section class="contact" id="contact">
+    <h2>Contact</h2>
+    <p>📍 Reșița, Caraș-Severin</p>
+    <p>📞 07xx xxx xxx</p>
+    <p>✉️ contact@powergymresita.ro</p><a href="mailto:contact@powergymresita.ro" class="btn">
+  Contactează-ne
+</a>
+
+  </section> <footer>
+    <p>© 2026 Power Gym Reșița. Toate drepturile rezervate.</p>
+  </footer></body>
+</html>
+
